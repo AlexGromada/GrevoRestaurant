@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import pkg from 'pg';
 import dotenv from 'dotenv';
 dotenv.config();
@@ -9,8 +10,10 @@ const pool = new Pool({
     database: process.env.DB_NAME,
     password: process.env.DB_PASS,
     port: process.env.DB_PORT,
+    // Supabase signs its server certificates with its own root CA, which Node doesn't trust
+    // by default. Passing it here lets Node verify the certificate and hostname (verify-full).
     ssl: {
-        rejectUnauthorized: false
+        ca: fs.readFileSync(new URL('../certs/prod-ca-2021.crt', import.meta.url), 'utf8')
     }
 });
 
