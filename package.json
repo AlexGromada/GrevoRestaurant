@@ -1,0 +1,14 @@
+{
+    "name": "grevo-restaurant",
+    "private": true,
+    "engines": {
+        "node": "26.x"
+    },
+    "scripts": {
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "devDependencies": {
+        "prettier": "3.10.3"
+    }
+}
