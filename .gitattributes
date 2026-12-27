@@ -1,0 +1,2 @@
+# Use LF in every text file on every OS. Git detects binary files (images, fonts) itself.
+* text=auto eol=lf

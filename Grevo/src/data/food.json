@@ -1288,7 +1288,7 @@
         "type": "pizza",
         "name": "Pepperoni Pizza",
         "description": "Savory pepperoni layered over mozzarella and tomato sauce. Bold, spicy, and comforting.",
-        "image": "/pizza3.jpg",
+        "image": "/pepperoni-pizza.webp",
         "price": "185",
         "ingredients": [
             [
@@ -1864,7 +1864,7 @@
         "type": "dessert",
         "name": "Panna Cotta",
         "description": "Silky Italian cream dessert with vanilla and berry coulis. Smooth, delicate, and elegant.",
-        "image": "/dessert8.jpg",
+        "image": "/panna-cotta.webp",
         "price": "100",
         "ingredients": [
             [
