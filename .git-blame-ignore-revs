@@ -1,0 +1,5 @@
+# Commits that git blame should skip (GitHub reads this file automatically).
+# To use it locally: git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# Format the codebase with Prettier
+92bbfa3d608f622a00150315e7065bce65449b8d
