@@ -10,13 +10,20 @@ import ArrowRight from "../assets/arrowRight.svg";
 import ArrowLeft from "../assets/arrowLeft.svg";
 import Trash from "../assets/trash.svg";
 import ImagePlaceholder from "../assets/foodPlaceholder.svg";
-import { removeFromCart, checkout, syncCart, fetchCart, increaseQuantity, decreaseQuantity } from "../store/slices/cartSlice.js";
+import {
+    removeFromCart,
+    checkout,
+    syncCart,
+    fetchCart,
+    increaseQuantity,
+    decreaseQuantity,
+} from "../store/slices/cartSlice.js";
 import { fetchOrders } from "../store/slices/ordersSlice.js";
 
 function Cart() {
     const dispatch = useDispatch();
-    const cart = useSelector(state => state.cart.items);
-    const loading = useSelector(state => state.cart.loading);
+    const cart = useSelector((state) => state.cart.items);
+    const loading = useSelector((state) => state.cart.loading);
     const token = localStorage.getItem("token");
 
     useEffect(() => {
@@ -36,7 +43,6 @@ function Cart() {
             </div>
         );
     }
-
 
     const increase = (id) => {
         dispatch(increaseQuantity(id));
@@ -59,7 +65,7 @@ function Cart() {
         if (cart.length === 0 || !token) return;
 
         const orderPayload = {
-            products: cart.map(item => `${item.name} x ${item.quantity}`),
+            products: cart.map((item) => `${item.name} x ${item.quantity}`),
             totalPrice: cart.reduce((sum, item) => sum + item.price * item.quantity, 0),
         };
 
@@ -78,8 +84,8 @@ function Cart() {
                             <h2 className="empty-cart-message">Your cart is empty</h2>
                         )}
 
-                        {cart.map(item => {
-                            const dish = foodData.find(d => d.id === item.id);
+                        {cart.map((item) => {
+                            const dish = foodData.find((d) => d.id === item.id);
 
                             return (
                                 <li className="cart-list__item" key={item.id}>
@@ -132,10 +138,7 @@ function Cart() {
                     {cart.length > 0 && (
                         <aside className="total-and-payment">
                             <p className="total-and-payment__total">Total: ₴{total}</p>
-                            <button
-                                onClick={pay}
-                                className="total-and-payment__payment"
-                            >
+                            <button onClick={pay} className="total-and-payment__payment">
                                 Pay
                             </button>
                         </aside>

@@ -23,25 +23,32 @@ function AboutUs() {
                         </div>
 
                         <div className="about-story">
-                            <p className="about-story__tagline">At Grevo, we believe the best moments happen around the table</p>
-
-                            <p className="about-story__text">
-                                Located in the heart of Odesa, Grevo is more than just a place to eat; it's a small, intimate 
-                                refuge dedicated to reclaimed warmth and local flavor. Born from a simple desire to blend 
-                                traditional Ukrainian hospitality with modern comfort.
+                            <p className="about-story__tagline">
+                                At Grevo, we believe the best moments happen around the table
                             </p>
 
                             <p className="about-story__text">
-                                Every piece of wood on our walls tells a story, selected to create the cozy, ambient refuge 
-                                you see today. We are passionate about artisan ingredients sourced directly from local 
-                                producers, ensuring every dish reflects the unique character of our community. When we 
-                                say "cozy," we mean a place where time slows down, conversations flow, and you are welcomed home.
+                                Located in the heart of Odesa, Grevo is more than just a place to
+                                eat; it's a small, intimate refuge dedicated to reclaimed warmth and
+                                local flavor. Born from a simple desire to blend traditional
+                                Ukrainian hospitality with modern comfort.
+                            </p>
+
+                            <p className="about-story__text">
+                                Every piece of wood on our walls tells a story, selected to create
+                                the cozy, ambient refuge you see today. We are passionate about
+                                artisan ingredients sourced directly from local producers, ensuring
+                                every dish reflects the unique character of our community. When we
+                                say "cozy," we mean a place where time slows down, conversations
+                                flow, and you are welcomed home.
                             </p>
                         </div>
                     </div>
 
                     <div className="about-invitation">
-                        <h4 className="about-invitation__text">Good food, honest wine, and an open door.</h4>
+                        <h4 className="about-invitation__text">
+                            Good food, honest wine, and an open door.
+                        </h4>
                         <p className="about-invitation__brand">come to Grevo today</p>
                     </div>
                 </div>

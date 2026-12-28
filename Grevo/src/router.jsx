@@ -10,10 +10,9 @@ import UserProfile from "./pages/UserProfile.jsx";
 import AuthenticationPage from "./pages/AuthenticationPage.jsx";
 import Cart from "./pages/Cart.jsx";
 import ChefsSpecial from "./pages/ChefsSpecial.jsx";
-import Sourcing from "./pages/Sourcing.jsx"
-import Events from "./pages/Events.jsx"
-import FAQ from "./pages/FAQ.jsx"
-
+import Sourcing from "./pages/Sourcing.jsx";
+import Events from "./pages/Events.jsx";
+import FAQ from "./pages/FAQ.jsx";
 
 export default createBrowserRouter([
     {
@@ -46,7 +45,7 @@ export default createBrowserRouter([
     },
     {
         path: "/authentication",
-        element: <AuthenticationPage/>,
+        element: <AuthenticationPage />,
     },
     {
         path: "/cart",
@@ -67,5 +66,5 @@ export default createBrowserRouter([
     {
         path: "/faq",
         element: <FAQ />,
-    }
+    },
 ]);

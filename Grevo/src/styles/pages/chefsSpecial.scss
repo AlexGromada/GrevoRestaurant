@@ -6,7 +6,7 @@
 .chefs-special-main {
     background: $main-bg;
     color: #fff;
-    
+
     .content {
         max-width: 800px;
         margin: 0 auto;
@@ -113,7 +113,9 @@
         border-radius: 8px;
         text-decoration: none;
         text-align: center;
-        transition: background-color 0.3s ease, transform 0.2s ease;
+        transition:
+            background-color 0.3s ease,
+            transform 0.2s ease;
         align-self: center;
         width: 100%;
         max-width: 300px;
@@ -127,12 +129,11 @@
 
 @include respond($bp-md) {
     .chefs-special-main .content {
-
         .special-hero-img {
             max-height: 300px;
             margin-bottom: 30px;
         }
-        
+
         .special-ingredients {
             padding: 24px;
         }

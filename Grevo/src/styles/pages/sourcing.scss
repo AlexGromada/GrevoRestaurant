@@ -6,7 +6,7 @@
 .sourcing-main {
     background: $main-bg;
     color: #fff;
-    
+
     .content {
         max-width: 800px;
         margin: 0 auto;
@@ -63,7 +63,9 @@
         padding: 30px;
         border-radius: 8px;
         border-left: 3px solid $accent;
-        transition: transform 0.2s ease, background-color 0.3s ease;
+        transition:
+            transform 0.2s ease,
+            background-color 0.3s ease;
 
         &:hover {
             background: rgba($secondary-alt-bg, 0.4);
@@ -102,7 +104,7 @@
 
         .partner-card {
             padding: 20px;
-            
+
             &:hover {
                 transform: none;
             }

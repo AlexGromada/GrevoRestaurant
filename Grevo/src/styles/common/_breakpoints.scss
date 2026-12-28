@@ -27,7 +27,7 @@ $bp-sm: 430px;
         @include respond($bp-xxl) {
             width: 1440px;
             max-width: 100%;
-            
+
             padding: {
                 right: 120px;
                 left: 120px;

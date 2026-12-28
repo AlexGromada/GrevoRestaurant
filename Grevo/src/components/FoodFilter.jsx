@@ -16,14 +16,18 @@ function FoodFilter({ toggleFilter, category, setCategory, image }) {
                     className={`food-menu__list-item ${category === item.key ? "active" : ""}`}
                     onClick={() => {
                         setCategory(item.key);
-                        toggleFilter(prev => prev ? !prev : prev)
+                        toggleFilter((prev) => (prev ? !prev : prev));
                     }}
                 >
                     {item.label}
                 </li>
             ))}
 
-            <img onClick={() => toggleFilter(prev => !prev)} src={image} alt="close/open switch icon" />
+            <img
+                onClick={() => toggleFilter((prev) => !prev)}
+                src={image}
+                alt="close/open switch icon"
+            />
         </ul>
     );
 }

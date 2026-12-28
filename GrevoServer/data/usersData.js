@@ -1,6 +1,6 @@
-import fs from 'node:fs';
-import pkg from 'pg';
-import dotenv from 'dotenv';
+import fs from "node:fs";
+import pkg from "pg";
+import dotenv from "dotenv";
 dotenv.config();
 const { Pool } = pkg;
 
@@ -13,30 +13,27 @@ const pool = new Pool({
     // Supabase signs its server certificates with its own root CA, which Node doesn't trust
     // by default. Passing it here lets Node verify the certificate and hostname (verify-full).
     ssl: {
-        ca: fs.readFileSync(new URL('../certs/prod-ca-2021.crt', import.meta.url), 'utf8')
-    }
+        ca: fs.readFileSync(new URL("../certs/prod-ca-2021.crt", import.meta.url), "utf8"),
+    },
 });
 
 export async function getUser(email) {
-    const res = await pool.query('SELECT * FROM users WHERE email = $1', [email]);
+    const res = await pool.query("SELECT * FROM users WHERE email = $1", [email]);
     return res.rows[0];
 }
 
 export async function getUserById(userId) {
-    const res = await pool.query('SELECT * FROM users WHERE id = $1', [userId]);
+    const res = await pool.query("SELECT * FROM users WHERE id = $1", [userId]);
     return res.rows[0];
 }
 
 export async function addUser(email, password) {
-    await pool.query(
-        'INSERT INTO users (email, password) VALUES ($1, $2)',
-        [email, password]
-    );
+    await pool.query("INSERT INTO users (email, password) VALUES ($1, $2)", [email, password]);
 }
 
 export async function getCart(userId) {
     try {
-        const res = await pool.query('SELECT items FROM cart WHERE user_id = $1', [userId]);
+        const res = await pool.query("SELECT items FROM cart WHERE user_id = $1", [userId]);
         const raw = res.rows[0]?.items;
 
         console.log("RAW DB CART:", raw);
@@ -44,7 +41,6 @@ export async function getCart(userId) {
         if (!raw) return [];
 
         return typeof raw === "string" ? JSON.parse(raw) : raw;
-
     } catch (err) {
         console.error("ERROR IN getCart:", err);
         throw err;
@@ -56,19 +52,19 @@ export async function updateCart(userId, items) {
     await pool.query(
         `INSERT INTO cart (user_id, items) VALUES ($1, $2)
          ON CONFLICT (user_id) DO UPDATE SET items = $2`,
-        [userId, itemsJson]
+        [userId, itemsJson],
     );
 }
 
 export async function getOrderHistory(userId) {
-    const res = await pool.query('SELECT orders FROM order_history WHERE user_id = $1', [userId]);
+    const res = await pool.query("SELECT orders FROM order_history WHERE user_id = $1", [userId]);
     return res.rows[0]?.orders || [];
 }
 
 export async function addOrder(userId, order) {
     const currentOrdersRes = await pool.query(
-        'SELECT orders FROM order_history WHERE user_id = $1',
-        [userId]
+        "SELECT orders FROM order_history WHERE user_id = $1",
+        [userId],
     );
 
     let currentOrders = currentOrdersRes.rows[0]?.orders;
@@ -86,16 +82,15 @@ export async function addOrder(userId, order) {
     await pool.query(
         `INSERT INTO order_history (user_id, orders) VALUES ($1, $2)
          ON CONFLICT (user_id) DO UPDATE SET orders = $2`,
-        [userId, JSON.stringify(updatedOrders)]
+        [userId, JSON.stringify(updatedOrders)],
     );
 }
-
 
 export async function getReservationsByDate(date) {
     try {
         const res = await pool.query(
-            'SELECT table_id, time, duration FROM reservations WHERE date = $1', 
-            [date]
+            "SELECT table_id, time, duration FROM reservations WHERE date = $1",
+            [date],
         );
         return res.rows;
     } catch (err) {
@@ -107,12 +102,12 @@ export async function getReservationsByDate(date) {
 export async function addReservation(userId, tableId, date, time, duration, guests) {
     try {
         await pool.query(
-            'INSERT INTO reservations (user_id, table_id, date, time, duration, guests) VALUES ($1, $2, $3, $4, $5, $6)',
-            [userId, tableId, date, time, duration, guests]
+            "INSERT INTO reservations (user_id, table_id, date, time, duration, guests) VALUES ($1, $2, $3, $4, $5, $6)",
+            [userId, tableId, date, time, duration, guests],
         );
     } catch (err) {
         console.error("ERROR IN addReservation:", err);
-        if (err.code === '23505') { 
+        if (err.code === "23505") {
             throw new Error("Table is already booked for this time.");
         }
         throw err;

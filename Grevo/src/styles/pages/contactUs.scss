@@ -46,8 +46,10 @@
 
             p {
                 margin: 0 0 10px 0;
-                &:last-child { margin: 0; }
-                
+                &:last-child {
+                    margin: 0;
+                }
+
                 strong {
                     color: $accent;
                 }
@@ -79,7 +81,8 @@
                 font-weight: bold;
             }
 
-            input, textarea {
+            input,
+            textarea {
                 @include font-text;
                 padding: 14px;
                 background: $dark-bg;
@@ -97,7 +100,7 @@
                     border-color: $accent;
                 }
             }
-            
+
             textarea {
                 resize: vertical;
             }
@@ -112,14 +115,16 @@
             border: none;
             border-radius: 8px;
             cursor: pointer;
-            transition: background-color 0.3s ease, transform 0.2s ease;
+            transition:
+                background-color 0.3s ease,
+                transform 0.2s ease;
             margin-top: 10px;
 
             &:hover {
                 filter: brightness(1.1);
                 transform: translateY(-2px);
             }
-            
+
             &:active {
                 transform: translateY(0);
             }

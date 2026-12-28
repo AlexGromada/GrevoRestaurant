@@ -1,6 +1,6 @@
-import { Link } from 'react-router';
+import { Link } from "react-router";
 import FoodPlaceholder from "../assets/foodPlaceholder.svg";
-import "../styles/components/menuItem.scss"
+import "../styles/components/menuItem.scss";
 
 function MenuItem({ id, name, pathToImage }) {
     return (
@@ -15,11 +15,9 @@ function MenuItem({ id, name, pathToImage }) {
                 />
             </div>
 
-            <div className="menu-item__name">
-                {name}
-            </div>
+            <div className="menu-item__name">{name}</div>
         </Link>
-    )
+    );
 }
 
-export default MenuItem
+export default MenuItem;

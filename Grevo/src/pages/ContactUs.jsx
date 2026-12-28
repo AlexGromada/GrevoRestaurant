@@ -13,12 +13,18 @@ function ContactUs() {
                         <div className="contact-info">
                             <h3 className="contact-info__title">Drop us a line</h3>
                             <p className="contact-info__text">
-                                Have a question about our menu, need to arrange a private event, or want to discuss dietary requirements? Send us a message and our team will get back to you shortly.
+                                Have a question about our menu, need to arrange a private event, or
+                                want to discuss dietary requirements? Send us a message and our team
+                                will get back to you shortly.
                             </p>
 
                             <div className="contact-info__details">
-                                <p><strong>Location:</strong> Odesa, Ukraine</p>
-                                <p><strong>Hours:</strong> Mon-Sat, 9:00-20:00</p>
+                                <p>
+                                    <strong>Location:</strong> Odesa, Ukraine
+                                </p>
+                                <p>
+                                    <strong>Hours:</strong> Mon-Sat, 9:00-20:00
+                                </p>
                             </div>
                         </div>
 
@@ -33,20 +39,40 @@ function ContactUs() {
 
                                 <div className="contact-form__group">
                                     <label htmlFor="name">Name</label>
-                                    <input type="text" id="name" name="name" placeholder="Your name" required />
+                                    <input
+                                        type="text"
+                                        id="name"
+                                        name="name"
+                                        placeholder="Your name"
+                                        required
+                                    />
                                 </div>
 
                                 <div className="contact-form__group">
                                     <label htmlFor="email">Email</label>
-                                    <input type="email" id="email" name="email" placeholder="Your email address" required />
+                                    <input
+                                        type="email"
+                                        id="email"
+                                        name="email"
+                                        placeholder="Your email address"
+                                        required
+                                    />
                                 </div>
 
                                 <div className="contact-form__group">
                                     <label htmlFor="message">Message</label>
-                                    <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                                    <textarea
+                                        id="message"
+                                        name="message"
+                                        rows="5"
+                                        placeholder="How can we help you?"
+                                        required
+                                    ></textarea>
                                 </div>
 
-                                <button type="submit" className="contact-form__submit">Send Message</button>
+                                <button type="submit" className="contact-form__submit">
+                                    Send Message
+                                </button>
                             </form>
                         </div>
                     </div>

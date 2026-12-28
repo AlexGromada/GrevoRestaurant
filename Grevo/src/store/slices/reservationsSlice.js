@@ -8,17 +8,17 @@ export const fetchBookedTables = createAsyncThunk(
         try {
             const token = localStorage.getItem("token");
             const response = await fetch(`${API_URL}/reservations?date=${date}`, {
-                headers: { Authorization: `Bearer ${token}` }
+                headers: { Authorization: `Bearer ${token}` },
             });
-            
+
             const data = await response.json();
             if (!response.ok) return rejectWithValue(data.error);
-            
+
             return data.bookedTables;
         } catch (err) {
             return rejectWithValue(err.message);
         }
-    }
+    },
 );
 
 export const submitReservation = createAsyncThunk(
@@ -28,21 +28,21 @@ export const submitReservation = createAsyncThunk(
             const token = localStorage.getItem("token");
             const response = await fetch(`${API_URL}/reservations`, {
                 method: "POST",
-                headers: { 
+                headers: {
                     "Content-Type": "application/json",
-                    Authorization: `Bearer ${token}` 
+                    Authorization: `Bearer ${token}`,
                 },
-                body: JSON.stringify(reservationData)
+                body: JSON.stringify(reservationData),
             });
 
             const data = await response.json();
             if (!response.ok) return rejectWithValue(data.error);
 
-            return data; 
+            return data;
         } catch (err) {
             return rejectWithValue(err.message);
         }
-    }
+    },
 );
 
 const reservationSlice = createSlice({
@@ -57,7 +57,7 @@ const reservationSlice = createSlice({
         clearReservationState: (state) => {
             state.error = null;
             state.successMessage = null;
-        }
+        },
     },
     extraReducers: (builder) => {
         builder
@@ -73,7 +73,7 @@ const reservationSlice = createSlice({
                 state.loading = false;
                 state.error = action.payload;
             })
-            
+
             .addCase(submitReservation.pending, (state) => {
                 state.loading = true;
                 state.error = null;
@@ -87,7 +87,7 @@ const reservationSlice = createSlice({
                 state.loading = false;
                 state.error = action.payload;
             });
-    }
+    },
 });
 
 export const { clearReservationState } = reservationSlice.actions;

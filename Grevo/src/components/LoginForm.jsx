@@ -22,7 +22,7 @@ function LoginForm({ switchFunction, isVisible }) {
                 login({
                     email: data.email,
                     password: data.password,
-                })
+                }),
             ).unwrap();
 
             navigate("/profile");
@@ -71,24 +71,14 @@ function LoginForm({ switchFunction, isVisible }) {
                 />
             </label>
 
-            {firstError && (
-                <p className="authentication-form__error">
-                    {firstError.message}
-                </p>
-            )}
+            {firstError && <p className="authentication-form__error">{firstError.message}</p>}
 
             <p className="authentication-form__note">
                 Don't have an account?{" "}
-                <span onClick={() => switchFunction("register")}>
-                    Create one!
-                </span>
+                <span onClick={() => switchFunction("register")}>Create one!</span>
             </p>
 
-            <button
-                type="submit"
-                className="authentication-form__submit"
-                disabled={isSubmitting}
-            >
+            <button type="submit" className="authentication-form__submit" disabled={isSubmitting}>
                 Login
             </button>
         </form>

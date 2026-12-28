@@ -3,7 +3,11 @@ import { useSelector, useDispatch } from "react-redux";
 import { Link } from "react-router-dom";
 import Header from "../components/Header.jsx";
 import Footer from "../components/Footer.jsx";
-import { fetchBookedTables, submitReservation, clearReservationState } from "../store/slices/reservationsSlice.js";
+import {
+    fetchBookedTables,
+    submitReservation,
+    clearReservationState,
+} from "../store/slices/reservationsSlice.js";
 
 import "../styles/pages/reservation.scss";
 
@@ -20,17 +24,19 @@ const baseTables = [
 ];
 
 const timeToMins = (timeStr) => {
-    const [h, m] = timeStr.split(':').map(Number);
+    const [h, m] = timeStr.split(":").map(Number);
     return h * 60 + m;
 };
 
-const getTodayStr = () => new Date().toLocaleDateString('en-CA');
+const getTodayStr = () => new Date().toLocaleDateString("en-CA");
 
 function Reservation() {
     const dispatch = useDispatch();
     const token = localStorage.getItem("token");
 
-    const { bookedTables, loading, error, successMessage } = useSelector((state) => state.reservations);
+    const { bookedTables, loading, error, successMessage } = useSelector(
+        (state) => state.reservations,
+    );
 
     const [date, setDate] = useState(getTodayStr());
     const [time, setTime] = useState("");
@@ -43,10 +49,15 @@ function Reservation() {
         for (let i = 0; i <= 30; i++) {
             const d = new Date();
             d.setDate(d.getDate() + i);
-            const value = d.toLocaleDateString('en-CA');
-            const label = i === 0 
-                ? `Today (${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })})`
-                : d.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+            const value = d.toLocaleDateString("en-CA");
+            const label =
+                i === 0
+                    ? `Today (${d.toLocaleDateString("en-US", { month: "short", day: "numeric" })})`
+                    : d.toLocaleDateString("en-US", {
+                          weekday: "short",
+                          month: "short",
+                          day: "numeric",
+                      });
             dates.push({ value, label });
         }
         return dates;
@@ -66,7 +77,7 @@ function Reservation() {
                 if (isToday && slotMins <= currentMins + 30) continue;
                 if (slotMins + duration > closingTimeMins) continue;
 
-                const timeStr = `${h.toString().padStart(2, '0')}:${m.toString().padStart(2, '0')}`;
+                const timeStr = `${h.toString().padStart(2, "0")}:${m.toString().padStart(2, "0")}`;
                 times.push(timeStr);
             }
         }
@@ -98,7 +109,9 @@ function Reservation() {
                     <div className="content">
                         <div className="auth-prompt">
                             <h2 className="auth-prompt__title">Want to secure your spot?</h2>
-                            <p className="auth-prompt__text">Log in or create an account to book a table instantly.</p>
+                            <p className="auth-prompt__text">
+                                Log in or create an account to book a table instantly.
+                            </p>
                             <Link className="auth-prompt__link" to="/authentication">
                                 Go to Login / Register
                             </Link>
@@ -110,27 +123,31 @@ function Reservation() {
         );
     }
 
-    const checkIsTaken = useCallback((tableId) => {
-        if (!time) return false;
-        const reqStart = timeToMins(time);
-        const reqEnd = reqStart + duration;
+    const checkIsTaken = useCallback(
+        (tableId) => {
+            if (!time) return false;
+            const reqStart = timeToMins(time);
+            const reqEnd = reqStart + duration;
 
-        return bookedTables.some((booking) => {
-            if (booking.table_id !== tableId) return false;
+            return bookedTables.some((booking) => {
+                if (booking.table_id !== tableId) return false;
 
-            const bookStart = timeToMins(booking.time);
-            const bookDuration = booking.duration || 60;
-            const bookEnd = bookStart + bookDuration;
+                const bookStart = timeToMins(booking.time);
+                const bookDuration = booking.duration || 60;
+                const bookEnd = bookStart + bookDuration;
 
-            return reqStart < bookEnd && reqEnd > bookStart;
-        });
-    }, [time, duration, bookedTables]);
+                return reqStart < bookEnd && reqEnd > bookStart;
+            });
+        },
+        [time, duration, bookedTables],
+    );
 
     const suitableTables = useMemo(() => {
         return baseTables.filter((table) => table.seats >= Number(guests));
     }, [guests]);
 
-    const areAllTablesTaken = suitableTables.length > 0 && suitableTables.every((table) => checkIsTaken(table.id));
+    const areAllTablesTaken =
+        suitableTables.length > 0 && suitableTables.every((table) => checkIsTaken(table.id));
 
     const handleTableSelect = (table) => {
         if (checkIsTaken(table.id)) return;
@@ -162,8 +179,16 @@ function Reservation() {
                         <form className="booking-form" onSubmit={handleReservationSubmit}>
                             <h2 className="booking-form__title">Book a Table</h2>
 
-                            {successMessage && <div className="booking-form__message booking-form__message--success">{successMessage}</div>}
-                            {error && <div className="booking-form__message booking-form__message--error">{error}</div>}
+                            {successMessage && (
+                                <div className="booking-form__message booking-form__message--success">
+                                    {successMessage}
+                                </div>
+                            )}
+                            {error && (
+                                <div className="booking-form__message booking-form__message--error">
+                                    {error}
+                                </div>
+                            )}
 
                             <div className="booking-form__group">
                                 <label className="booking-form__label">Date</label>
@@ -172,8 +197,10 @@ function Reservation() {
                                     value={date}
                                     onChange={(e) => setDate(e.target.value)}
                                 >
-                                    {availableDates.map(d => (
-                                        <option key={d.value} value={d.value}>{d.label}</option>
+                                    {availableDates.map((d) => (
+                                        <option key={d.value} value={d.value}>
+                                            {d.label}
+                                        </option>
                                     ))}
                                 </select>
                             </div>
@@ -210,8 +237,10 @@ function Reservation() {
                                     {availableTimes.length === 0 ? (
                                         <option value="">No times available</option>
                                     ) : (
-                                        availableTimes.map(t => (
-                                            <option key={t} value={t}>{t}</option>
+                                        availableTimes.map((t) => (
+                                            <option key={t} value={t}>
+                                                {t}
+                                            </option>
                                         ))
                                     )}
                                 </select>
@@ -246,18 +275,32 @@ function Reservation() {
                             <h3 className="table-grid__title">Select an Available Table</h3>
 
                             {!date || !time ? (
-                                <p className="table-grid__prompt">Please select a date and time to see availability.</p>
+                                <p className="table-grid__prompt">
+                                    Please select a date and time to see availability.
+                                </p>
                             ) : suitableTables.length === 0 ? (
                                 <div className="table-grid__empty-message">
                                     <h4>Party too large?</h4>
-                                    <p>We're sorry, but we don't have individual tables that can accommodate {guests} guests.</p>
-                                    <p>Please try splitting your party or contact the restaurant directly for large group bookings.</p>
+                                    <p>
+                                        We're sorry, but we don't have individual tables that can
+                                        accommodate {guests} guests.
+                                    </p>
+                                    <p>
+                                        Please try splitting your party or contact the restaurant
+                                        directly for large group bookings.
+                                    </p>
                                 </div>
                             ) : areAllTablesTaken ? (
                                 <div className="table-grid__empty-message">
                                     <h4>Fully Booked!</h4>
-                                    <p>It looks like all our tables for this party size are taken at this specific time.</p>
-                                    <p>Try tweaking your reservation time or selecting a different date to find an open spot!</p>
+                                    <p>
+                                        It looks like all our tables for this party size are taken
+                                        at this specific time.
+                                    </p>
+                                    <p>
+                                        Try tweaking your reservation time or selecting a different
+                                        date to find an open spot!
+                                    </p>
                                 </div>
                             ) : (
                                 <>
@@ -268,25 +311,36 @@ function Reservation() {
                                                 <div
                                                     key={table.id}
                                                     onClick={() => handleTableSelect(table)}
-                                                    className={`table-grid__card ${isTaken ? 'taken' : 'available'} ${selectedTable === table.id ? 'selected' : ''}`}
+                                                    className={`table-grid__card ${isTaken ? "taken" : "available"} ${selectedTable === table.id ? "selected" : ""}`}
                                                 >
-                                                    <span className="table-grid__name">{table.name}</span>
-                                                    <span className="table-grid__seats">{table.seats} Seats</span>
+                                                    <span className="table-grid__name">
+                                                        {table.name}
+                                                    </span>
+                                                    <span className="table-grid__seats">
+                                                        {table.seats} Seats
+                                                    </span>
                                                 </div>
-                                            )
+                                            );
                                         })}
                                     </div>
 
                                     <div className="table-legend">
-                                        <div className="table-legend__item"><span className="table-legend__box available"></span> Available</div>
-                                        <div className="table-legend__item"><span className="table-legend__box taken"></span> Taken</div>
-                                        <div className="table-legend__item"><span className="table-legend__box selected"></span> Selected</div>
+                                        <div className="table-legend__item">
+                                            <span className="table-legend__box available"></span>{" "}
+                                            Available
+                                        </div>
+                                        <div className="table-legend__item">
+                                            <span className="table-legend__box taken"></span> Taken
+                                        </div>
+                                        <div className="table-legend__item">
+                                            <span className="table-legend__box selected"></span>{" "}
+                                            Selected
+                                        </div>
                                     </div>
                                 </>
                             )}
                         </div>
                     </div>
-
                 </div>
             </main>
 

@@ -283,7 +283,6 @@
     }
 }
 
-
 @include respond($bp-lg) {
     .reservation-main {
         .content {
@@ -336,7 +335,6 @@
     }
 }
 
-
 @include respond($bp-sm) {
     .reservation-main {
         .content {
@@ -344,14 +342,14 @@
                 width: 100%;
                 padding: 40px 20px;
             }
-            
+
             .table-grid {
                 &__layout {
                     grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
                 }
             }
 
-            .table-legend{
+            .table-legend {
                 flex-wrap: wrap;
                 justify-content: space-between;
                 gap: 12px;

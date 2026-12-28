@@ -25,7 +25,7 @@ function RegisterForm({ switchFunction, isVisible }) {
                 registerUser({
                     email: data.email,
                     password: data.password,
-                })
+                }),
             ).unwrap();
 
             navigate("/profile");
@@ -37,11 +37,7 @@ function RegisterForm({ switchFunction, isVisible }) {
         }
     };
 
-    const firstError =
-        errors.email ||
-        errors.password ||
-        errors.confirmPassword ||
-        errors.root;
+    const firstError = errors.email || errors.password || errors.confirmPassword || errors.root;
 
     return (
         <form
@@ -80,42 +76,30 @@ function RegisterForm({ switchFunction, isVisible }) {
             </label>
 
             <label className="authentication-form__label">
-                <h4 className="authentication-form__label-title">
-                    Confirm Password
-                </h4>
+                <h4 className="authentication-form__label-title">Confirm Password</h4>
                 <input
                     className="authentication-form__input"
                     type="password"
                     placeholder="Repeat your password"
                     {...register("confirmPassword", {
                         required: "Please confirm your password",
-                        validate: (value) =>
-                            value === password || "Passwords do not match",
+                        validate: (value) => value === password || "Passwords do not match",
                     })}
                 />
             </label>
 
             {firstError && (
-                <p
-                    className="authentication-form__note"
-                    style={{ color: "red" }}
-                >
+                <p className="authentication-form__note" style={{ color: "red" }}>
                     {firstError.message}
                 </p>
             )}
 
             <p className="authentication-form__note">
                 Already have an account?{" "}
-                <span onClick={() => switchFunction("login")}>
-                    Sign in!
-                </span>
+                <span onClick={() => switchFunction("login")}>Sign in!</span>
             </p>
 
-            <button
-                type="submit"
-                className="authentication-form__submit"
-                disabled={isSubmitting}
-            >
+            <button type="submit" className="authentication-form__submit" disabled={isSubmitting}>
                 Register
             </button>
         </form>

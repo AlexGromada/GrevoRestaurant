@@ -7,40 +7,15 @@
         "image": "/garlic-herb-chicken.jpg",
         "price": "155",
         "ingredients": [
-            [
-                "Chicken breast",
-                "150g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Carrots",
-                "20g"
-            ],
-            [
-                "Broccoli",
-                "100g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Herbs mix",
-                "3g"
-            ],
-            [
-                "Salt & pepper",
-                "1g"
-            ]
+            ["Chicken breast", "150g"],
+            ["Garlic", "6g"],
+            ["Carrots", "20g"],
+            ["Broccoli", "100g"],
+            ["Butter", "20g"],
+            ["Herbs mix", "3g"],
+            ["Salt & pepper", "1g"]
         ],
-        "bestWith": [
-            5,
-            4,
-            2
-        ]
+        "bestWith": [5, 4, 2]
     },
     {
         "id": 2,
@@ -50,36 +25,14 @@
         "image": "/crispy-garden-salad.jpg",
         "price": "110",
         "ingredients": [
-            [
-                "Lettuce",
-                "60g"
-            ],
-            [
-                "Cucumber",
-                "40g"
-            ],
-            [
-                "Tomatoes",
-                "40g"
-            ],
-            [
-                "Olive oil",
-                "10g"
-            ],
-            [
-                "Herbs mix",
-                "2g"
-            ],
-            [
-                "Salt & pepper",
-                "1g"
-            ]
+            ["Lettuce", "60g"],
+            ["Cucumber", "40g"],
+            ["Tomatoes", "40g"],
+            ["Olive oil", "10g"],
+            ["Herbs mix", "2g"],
+            ["Salt & pepper", "1g"]
         ],
-        "bestWith": [
-            1,
-            3,
-            5
-        ]
+        "bestWith": [1, 3, 5]
     },
     {
         "id": 3,
@@ -89,36 +42,14 @@
         "image": "/four-cheese-pizza.jpg",
         "price": "185",
         "ingredients": [
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Cheddar",
-                "40g"
-            ],
-            [
-                "Parmesan",
-                "20g"
-            ],
-            [
-                "Cream cheese",
-                "30g"
-            ],
-            [
-                "Tomato sauce",
-                "40g"
-            ],
-            [
-                "Herbs mix",
-                "2g"
-            ]
+            ["Mozzarella", "80g"],
+            ["Cheddar", "40g"],
+            ["Parmesan", "20g"],
+            ["Cream cheese", "30g"],
+            ["Tomato sauce", "40g"],
+            ["Herbs mix", "2g"]
         ],
-        "bestWith": [
-            1,
-            2,
-            5
-        ]
+        "bestWith": [1, 2, 5]
     },
     {
         "id": 4,
@@ -128,36 +59,14 @@
         "image": "/caramel-cream-tart.jpg",
         "price": "95",
         "ingredients": [
-            [
-                "Caramel",
-                "40g"
-            ],
-            [
-                "Cream",
-                "60g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Flour",
-                "30g"
-            ],
-            [
-                "Sugar",
-                "20g"
-            ],
-            [
-                "Salt",
-                "1g"
-            ]
+            ["Caramel", "40g"],
+            ["Cream", "60g"],
+            ["Butter", "20g"],
+            ["Flour", "30g"],
+            ["Sugar", "20g"],
+            ["Salt", "1g"]
         ],
-        "bestWith": [
-            1,
-            3,
-            5
-        ]
+        "bestWith": [1, 3, 5]
     },
     {
         "id": 5,
@@ -167,28 +76,12 @@
         "image": "/mint-lemon-tea.jpg",
         "price": "55",
         "ingredients": [
-            [
-                "Tea",
-                "200g"
-            ],
-            [
-                "Lemon",
-                "20g"
-            ],
-            [
-                "Mint",
-                "4g"
-            ],
-            [
-                "Honey",
-                "15g"
-            ]
+            ["Tea", "200g"],
+            ["Lemon", "20g"],
+            ["Mint", "4g"],
+            ["Honey", "15g"]
         ],
-        "bestWith": [
-            1,
-            3,
-            4
-        ]
+        "bestWith": [1, 3, 4]
     },
     {
         "id": 6,
@@ -198,36 +91,14 @@
         "image": "/beef-stroganoff.jpg",
         "price": "165",
         "ingredients": [
-            [
-                "Beef",
-                "150g"
-            ],
-            [
-                "Mushrooms",
-                "60g"
-            ],
-            [
-                "Onion",
-                "40g"
-            ],
-            [
-                "Cream",
-                "50g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Beef", "150g"],
+            ["Mushrooms", "60g"],
+            ["Onion", "40g"],
+            ["Cream", "50g"],
+            ["Butter", "20g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            4
-        ]
+        "bestWith": [2, 5, 4]
     },
     {
         "id": 7,
@@ -237,32 +108,13 @@
         "image": "/grilled-salmon.jpg",
         "price": "175",
         "ingredients": [
-            [
-                "Salmon",
-                "160g"
-            ],
-            [
-                "Lemon",
-                "20g"
-            ],
-            [
-                "Dill",
-                "3g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Salmon", "160g"],
+            ["Lemon", "20g"],
+            ["Dill", "3g"],
+            ["Olive oil", "15g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            13
-        ]
+        "bestWith": [2, 5, 13]
     },
     {
         "id": 8,
@@ -272,36 +124,14 @@
         "image": "/vegetable-stirfry.jpg",
         "price": "140",
         "ingredients": [
-            [
-                "Broccoli",
-                "60g"
-            ],
-            [
-                "Carrots",
-                "40g"
-            ],
-            [
-                "Bell peppers",
-                "50g"
-            ],
-            [
-                "Soy sauce",
-                "15g"
-            ],
-            [
-                "Garlic",
-                "5g"
-            ],
-            [
-                "Sesame oil",
-                "10g"
-            ]
+            ["Broccoli", "60g"],
+            ["Carrots", "40g"],
+            ["Bell peppers", "50g"],
+            ["Soy sauce", "15g"],
+            ["Garlic", "5g"],
+            ["Sesame oil", "10g"]
         ],
-        "bestWith": [
-            5,
-            2,
-            14
-        ]
+        "bestWith": [5, 2, 14]
     },
     {
         "id": 9,
@@ -311,32 +141,13 @@
         "image": "/roast-duck.jpg",
         "price": "190",
         "ingredients": [
-            [
-                "Duck",
-                "200g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Rosemary",
-                "3g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Duck", "200g"],
+            ["Garlic", "6g"],
+            ["Rosemary", "3g"],
+            ["Butter", "20g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            5,
-            4,
-            15
-        ]
+        "bestWith": [5, 4, 15]
     },
     {
         "id": 10,
@@ -346,32 +157,13 @@
         "image": "/stuffed-peppers.jpg",
         "price": "150",
         "ingredients": [
-            [
-                "Bell peppers",
-                "120g"
-            ],
-            [
-                "Rice",
-                "60g"
-            ],
-            [
-                "Minced beef",
-                "80g"
-            ],
-            [
-                "Tomato sauce",
-                "40g"
-            ],
-            [
-                "Herbs mix",
-                "3g"
-            ]
+            ["Bell peppers", "120g"],
+            ["Rice", "60g"],
+            ["Minced beef", "80g"],
+            ["Tomato sauce", "40g"],
+            ["Herbs mix", "3g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            16
-        ]
+        "bestWith": [2, 5, 16]
     },
     {
         "id": 11,
@@ -381,32 +173,13 @@
         "image": "/carbonara.jpg",
         "price": "160",
         "ingredients": [
-            [
-                "Spaghetti",
-                "100g"
-            ],
-            [
-                "Pancetta",
-                "50g"
-            ],
-            [
-                "Egg yolk",
-                "30g"
-            ],
-            [
-                "Parmesan",
-                "20g"
-            ],
-            [
-                "Black pepper",
-                "2g"
-            ]
+            ["Spaghetti", "100g"],
+            ["Pancetta", "50g"],
+            ["Egg yolk", "30g"],
+            ["Parmesan", "20g"],
+            ["Black pepper", "2g"]
         ],
-        "bestWith": [
-            5,
-            2,
-            17
-        ]
+        "bestWith": [5, 2, 17]
     },
     {
         "id": 12,
@@ -416,32 +189,13 @@
         "image": "/chicken-curry.jpg",
         "price": "170",
         "ingredients": [
-            [
-                "Chicken thigh",
-                "150g"
-            ],
-            [
-                "Curry paste",
-                "20g"
-            ],
-            [
-                "Coconut milk",
-                "80g"
-            ],
-            [
-                "Onion",
-                "40g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ]
+            ["Chicken thigh", "150g"],
+            ["Curry paste", "20g"],
+            ["Coconut milk", "80g"],
+            ["Onion", "40g"],
+            ["Garlic", "6g"]
         ],
-        "bestWith": [
-            5,
-            2,
-            18
-        ]
+        "bestWith": [5, 2, 18]
     },
     {
         "id": 13,
@@ -451,32 +205,13 @@
         "image": "/lamb-chops.jpg",
         "price": "185",
         "ingredients": [
-            [
-                "Lamb chops",
-                "180g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Rosemary",
-                "3g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Lamb chops", "180g"],
+            ["Garlic", "6g"],
+            ["Rosemary", "3g"],
+            ["Olive oil", "15g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            5,
-            4,
-            19
-        ]
+        "bestWith": [5, 4, 19]
     },
     {
         "id": 14,
@@ -486,32 +221,13 @@
         "image": "/vegetable-lasagna.jpg",
         "price": "160",
         "ingredients": [
-            [
-                "Lasagna sheets",
-                "100g"
-            ],
-            [
-                "Zucchini",
-                "40g"
-            ],
-            [
-                "Spinach",
-                "40g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Cheese mix",
-                "50g"
-            ]
+            ["Lasagna sheets", "100g"],
+            ["Zucchini", "40g"],
+            ["Spinach", "40g"],
+            ["Tomato sauce", "60g"],
+            ["Cheese mix", "50g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            20
-        ]
+        "bestWith": [2, 5, 20]
     },
     {
         "id": 15,
@@ -521,32 +237,13 @@
         "image": "/shrimp-risotto.jpg",
         "price": "175",
         "ingredients": [
-            [
-                "Shrimp",
-                "100g"
-            ],
-            [
-                "Arborio rice",
-                "80g"
-            ],
-            [
-                "Onion",
-                "30g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Parmesan",
-                "20g"
-            ]
+            ["Shrimp", "100g"],
+            ["Arborio rice", "80g"],
+            ["Onion", "30g"],
+            ["Butter", "20g"],
+            ["Parmesan", "20g"]
         ],
-        "bestWith": [
-            5,
-            2,
-            21
-        ]
+        "bestWith": [5, 2, 21]
     },
     {
         "id": 16,
@@ -556,28 +253,12 @@
         "image": "/bbq-ribs.jpg",
         "price": "185",
         "ingredients": [
-            [
-                "Pork ribs",
-                "200g"
-            ],
-            [
-                "BBQ sauce",
-                "50g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Pork ribs", "200g"],
+            ["BBQ sauce", "50g"],
+            ["Garlic", "6g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            5,
-            4,
-            22
-        ]
+        "bestWith": [5, 4, 22]
     },
     {
         "id": 17,
@@ -587,32 +268,13 @@
         "image": "/falafel.jpg",
         "price": "145",
         "ingredients": [
-            [
-                "Chickpeas",
-                "100g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Parsley",
-                "5g"
-            ],
-            [
-                "Tahini",
-                "20g"
-            ],
-            [
-                "Pita bread",
-                "60g"
-            ]
+            ["Chickpeas", "100g"],
+            ["Garlic", "6g"],
+            ["Parsley", "5g"],
+            ["Tahini", "20g"],
+            ["Pita bread", "60g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            23
-        ]
+        "bestWith": [2, 5, 23]
     },
     {
         "id": 18,
@@ -622,32 +284,13 @@
         "image": "/stuffed-eggplant.jpg",
         "price": "150",
         "ingredients": [
-            [
-                "Eggplant",
-                "120g"
-            ],
-            [
-                "Minced beef",
-                "80g"
-            ],
-            [
-                "Rice",
-                "60g"
-            ],
-            [
-                "Tomato sauce",
-                "40g"
-            ],
-            [
-                "Herbs mix",
-                "3g"
-            ]
+            ["Eggplant", "120g"],
+            ["Minced beef", "80g"],
+            ["Rice", "60g"],
+            ["Tomato sauce", "40g"],
+            ["Herbs mix", "3g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            24
-        ]
+        "bestWith": [2, 5, 24]
     },
     {
         "id": 19,
@@ -657,32 +300,13 @@
         "image": "/paella.jpg",
         "price": "190",
         "ingredients": [
-            [
-                "Rice",
-                "100g"
-            ],
-            [
-                "Shrimp",
-                "60g"
-            ],
-            [
-                "Mussels",
-                "60g"
-            ],
-            [
-                "Saffron",
-                "2g"
-            ],
-            [
-                "Peas",
-                "40g"
-            ]
+            ["Rice", "100g"],
+            ["Shrimp", "60g"],
+            ["Mussels", "60g"],
+            ["Saffron", "2g"],
+            ["Peas", "40g"]
         ],
-        "bestWith": [
-            5,
-            2,
-            25
-        ]
+        "bestWith": [5, 2, 25]
     },
     {
         "id": 20,
@@ -692,36 +316,14 @@
         "image": "/turkey-meatballs.jpg",
         "price": "155",
         "ingredients": [
-            [
-                "Turkey mince",
-                "150g"
-            ],
-            [
-                "Onion",
-                "30g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Breadcrumbs",
-                "20g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Turkey mince", "150g"],
+            ["Onion", "30g"],
+            ["Garlic", "6g"],
+            ["Tomato sauce", "60g"],
+            ["Breadcrumbs", "20g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            26
-        ]
+        "bestWith": [2, 5, 26]
     },
     {
         "id": 21,
@@ -731,32 +333,13 @@
         "image": "/cabbage-rolls.jpg",
         "price": "150",
         "ingredients": [
-            [
-                "Cabbage leaves",
-                "120g"
-            ],
-            [
-                "Rice",
-                "60g"
-            ],
-            [
-                "Minced pork",
-                "80g"
-            ],
-            [
-                "Tomato sauce",
-                "50g"
-            ],
-            [
-                "Herbs mix",
-                "3g"
-            ]
+            ["Cabbage leaves", "120g"],
+            ["Rice", "60g"],
+            ["Minced pork", "80g"],
+            ["Tomato sauce", "50g"],
+            ["Herbs mix", "3g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            27
-        ]
+        "bestWith": [2, 5, 27]
     },
     {
         "id": 22,
@@ -766,32 +349,13 @@
         "image": "/teriyaki-chicken.jpg",
         "price": "165",
         "ingredients": [
-            [
-                "Chicken thigh",
-                "150g"
-            ],
-            [
-                "Teriyaki sauce",
-                "40g"
-            ],
-            [
-                "Sesame seeds",
-                "5g"
-            ],
-            [
-                "Spring onion",
-                "20g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ]
+            ["Chicken thigh", "150g"],
+            ["Teriyaki sauce", "40g"],
+            ["Sesame seeds", "5g"],
+            ["Spring onion", "20g"],
+            ["Garlic", "6g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            28
-        ]
+        "bestWith": [2, 5, 28]
     },
     {
         "id": 23,
@@ -801,32 +365,13 @@
         "image": "/moussaka.jpg",
         "price": "180",
         "ingredients": [
-            [
-                "Eggplant",
-                "100g"
-            ],
-            [
-                "Minced lamb",
-                "100g"
-            ],
-            [
-                "Onion",
-                "40g"
-            ],
-            [
-                "Tomato sauce",
-                "50g"
-            ],
-            [
-                "Béchamel sauce",
-                "60g"
-            ]
+            ["Eggplant", "100g"],
+            ["Minced lamb", "100g"],
+            ["Onion", "40g"],
+            ["Tomato sauce", "50g"],
+            ["Béchamel sauce", "60g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            29
-        ]
+        "bestWith": [2, 5, 29]
     },
     {
         "id": 24,
@@ -836,32 +381,13 @@
         "image": "/stuffed-zucchini.jpg",
         "price": "145",
         "ingredients": [
-            [
-                "Zucchini",
-                "120g"
-            ],
-            [
-                "Rice",
-                "60g"
-            ],
-            [
-                "Tomatoes",
-                "40g"
-            ],
-            [
-                "Cheese mix",
-                "40g"
-            ],
-            [
-                "Herbs mix",
-                "3g"
-            ]
+            ["Zucchini", "120g"],
+            ["Rice", "60g"],
+            ["Tomatoes", "40g"],
+            ["Cheese mix", "40g"],
+            ["Herbs mix", "3g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            30
-        ]
+        "bestWith": [2, 5, 30]
     },
     {
         "id": 25,
@@ -871,32 +397,13 @@
         "image": "/pork-schnitzel.jpg",
         "price": "160",
         "ingredients": [
-            [
-                "Pork cutlet",
-                "150g"
-            ],
-            [
-                "Breadcrumbs",
-                "40g"
-            ],
-            [
-                "Egg",
-                "30g"
-            ],
-            [
-                "Flour",
-                "30g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Pork cutlet", "150g"],
+            ["Breadcrumbs", "40g"],
+            ["Egg", "30g"],
+            ["Flour", "30g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            31
-        ]
+        "bestWith": [2, 5, 31]
     },
     {
         "id": 26,
@@ -906,32 +413,13 @@
         "image": "/vegetable-curry.jpg",
         "price": "150",
         "ingredients": [
-            [
-                "Potatoes",
-                "60g"
-            ],
-            [
-                "Carrots",
-                "40g"
-            ],
-            [
-                "Cauliflower",
-                "50g"
-            ],
-            [
-                "Curry paste",
-                "20g"
-            ],
-            [
-                "Coconut milk",
-                "80g"
-            ]
+            ["Potatoes", "60g"],
+            ["Carrots", "40g"],
+            ["Cauliflower", "50g"],
+            ["Curry paste", "20g"],
+            ["Coconut milk", "80g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            32
-        ]
+        "bestWith": [2, 5, 32]
     },
     {
         "id": 27,
@@ -941,32 +429,13 @@
         "image": "/stuffed-mushrooms.jpg",
         "price": "140",
         "ingredients": [
-            [
-                "Mushrooms",
-                "120g"
-            ],
-            [
-                "Cheese mix",
-                "40g"
-            ],
-            [
-                "Breadcrumbs",
-                "20g"
-            ],
-            [
-                "Garlic",
-                "6g"
-            ],
-            [
-                "Parsley",
-                "5g"
-            ]
+            ["Mushrooms", "120g"],
+            ["Cheese mix", "40g"],
+            ["Breadcrumbs", "20g"],
+            ["Garlic", "6g"],
+            ["Parsley", "5g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            33
-        ]
+        "bestWith": [2, 5, 33]
     },
     {
         "id": 28,
@@ -976,36 +445,14 @@
         "image": "/salad2.jpg",
         "price": "120",
         "ingredients": [
-            [
-                "Tomatoes",
-                "60g"
-            ],
-            [
-                "Cucumber",
-                "40g"
-            ],
-            [
-                "Red onion",
-                "20g"
-            ],
-            [
-                "Feta cheese",
-                "40g"
-            ],
-            [
-                "Olives",
-                "30g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ]
+            ["Tomatoes", "60g"],
+            ["Cucumber", "40g"],
+            ["Red onion", "20g"],
+            ["Feta cheese", "40g"],
+            ["Olives", "30g"],
+            ["Olive oil", "15g"]
         ],
-        "bestWith": [
-            3,
-            5,
-            20
-        ]
+        "bestWith": [3, 5, 20]
     },
     {
         "id": 29,
@@ -1015,32 +462,13 @@
         "image": "/salad3.jpg",
         "price": "125",
         "ingredients": [
-            [
-                "Romaine lettuce",
-                "70g"
-            ],
-            [
-                "Parmesan",
-                "20g"
-            ],
-            [
-                "Croutons",
-                "30g"
-            ],
-            [
-                "Caesar dressing",
-                "30g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Romaine lettuce", "70g"],
+            ["Parmesan", "20g"],
+            ["Croutons", "30g"],
+            ["Caesar dressing", "30g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            1,
-            3,
-            5
-        ]
+        "bestWith": [1, 3, 5]
     },
     {
         "id": 30,
@@ -1050,32 +478,13 @@
         "image": "/salad4.jpg",
         "price": "115",
         "ingredients": [
-            [
-                "Mozzarella",
-                "60g"
-            ],
-            [
-                "Tomatoes",
-                "60g"
-            ],
-            [
-                "Basil",
-                "5g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ],
-            [
-                "Salt & pepper",
-                "2g"
-            ]
+            ["Mozzarella", "60g"],
+            ["Tomatoes", "60g"],
+            ["Basil", "5g"],
+            ["Olive oil", "15g"],
+            ["Salt & pepper", "2g"]
         ],
-        "bestWith": [
-            3,
-            5,
-            11
-        ]
+        "bestWith": [3, 5, 11]
     },
     {
         "id": 31,
@@ -1085,32 +494,13 @@
         "image": "/salad5.jpg",
         "price": "130",
         "ingredients": [
-            [
-                "Quinoa",
-                "80g"
-            ],
-            [
-                "Avocado",
-                "40g"
-            ],
-            [
-                "Spinach",
-                "40g"
-            ],
-            [
-                "Lemon juice",
-                "10g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ]
+            ["Quinoa", "80g"],
+            ["Avocado", "40g"],
+            ["Spinach", "40g"],
+            ["Lemon juice", "10g"],
+            ["Olive oil", "15g"]
         ],
-        "bestWith": [
-            8,
-            5,
-            17
-        ]
+        "bestWith": [8, 5, 17]
     },
     {
         "id": 32,
@@ -1120,32 +510,13 @@
         "image": "/salad6.jpg",
         "price": "135",
         "ingredients": [
-            [
-                "Beetroot",
-                "80g"
-            ],
-            [
-                "Goat cheese",
-                "40g"
-            ],
-            [
-                "Walnuts",
-                "20g"
-            ],
-            [
-                "Arugula",
-                "40g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ]
+            ["Beetroot", "80g"],
+            ["Goat cheese", "40g"],
+            ["Walnuts", "20g"],
+            ["Arugula", "40g"],
+            ["Olive oil", "15g"]
         ],
-        "bestWith": [
-            7,
-            5,
-            19
-        ]
+        "bestWith": [7, 5, 19]
     },
     {
         "id": 33,
@@ -1155,32 +526,13 @@
         "image": "/salad7.jpg",
         "price": "125",
         "ingredients": [
-            [
-                "Cabbage",
-                "60g"
-            ],
-            [
-                "Carrots",
-                "40g"
-            ],
-            [
-                "Sesame seeds",
-                "10g"
-            ],
-            [
-                "Soy sauce",
-                "15g"
-            ],
-            [
-                "Ginger",
-                "5g"
-            ]
+            ["Cabbage", "60g"],
+            ["Carrots", "40g"],
+            ["Sesame seeds", "10g"],
+            ["Soy sauce", "15g"],
+            ["Ginger", "5g"]
         ],
-        "bestWith": [
-            22,
-            5,
-            26
-        ]
+        "bestWith": [22, 5, 26]
     },
     {
         "id": 34,
@@ -1190,32 +542,13 @@
         "image": "/salad8.jpg",
         "price": "140",
         "ingredients": [
-            [
-                "Avocado",
-                "60g"
-            ],
-            [
-                "Mango",
-                "60g"
-            ],
-            [
-                "Lime juice",
-                "10g"
-            ],
-            [
-                "Mixed greens",
-                "40g"
-            ],
-            [
-                "Olive oil",
-                "15g"
-            ]
+            ["Avocado", "60g"],
+            ["Mango", "60g"],
+            ["Lime juice", "10g"],
+            ["Mixed greens", "40g"],
+            ["Olive oil", "15g"]
         ],
-        "bestWith": [
-            7,
-            5,
-            18
-        ]
+        "bestWith": [7, 5, 18]
     },
     {
         "id": 35,
@@ -1225,32 +558,13 @@
         "image": "/salad9.jpg",
         "price": "125",
         "ingredients": [
-            [
-                "Spinach",
-                "60g"
-            ],
-            [
-                "Strawberries",
-                "60g"
-            ],
-            [
-                "Balsamic glaze",
-                "15g"
-            ],
-            [
-                "Walnuts",
-                "20g"
-            ],
-            [
-                "Feta cheese",
-                "30g"
-            ]
+            ["Spinach", "60g"],
+            ["Strawberries", "60g"],
+            ["Balsamic glaze", "15g"],
+            ["Walnuts", "20g"],
+            ["Feta cheese", "30g"]
         ],
-        "bestWith": [
-            15,
-            5,
-            27
-        ]
+        "bestWith": [15, 5, 27]
     },
     {
         "id": 36,
@@ -1260,28 +574,12 @@
         "image": "/pizza2.jpg",
         "price": "170",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Basil",
-                "5g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Basil", "5g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            28
-        ]
+        "bestWith": [2, 5, 28]
     },
     {
         "id": 37,
@@ -1291,28 +589,12 @@
         "image": "/pepperoni-pizza.webp",
         "price": "185",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Pepperoni",
-                "60g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Pepperoni", "60g"]
         ],
-        "bestWith": [
-            5,
-            29,
-            25
-        ]
+        "bestWith": [5, 29, 25]
     },
     {
         "id": 38,
@@ -1322,40 +604,15 @@
         "image": "/pizza4.jpg",
         "price": "175",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Bell peppers",
-                "40g"
-            ],
-            [
-                "Onions",
-                "30g"
-            ],
-            [
-                "Mushrooms",
-                "40g"
-            ],
-            [
-                "Olives",
-                "30g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Bell peppers", "40g"],
+            ["Onions", "30g"],
+            ["Mushrooms", "40g"],
+            ["Olives", "30g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            31
-        ]
+        "bestWith": [2, 5, 31]
     },
     {
         "id": 39,
@@ -1365,32 +622,13 @@
         "image": "/pizza5.jpg",
         "price": "190",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "BBQ sauce",
-                "50g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Chicken breast",
-                "80g"
-            ],
-            [
-                "Onions",
-                "30g"
-            ]
+            ["Pizza dough", "120g"],
+            ["BBQ sauce", "50g"],
+            ["Mozzarella", "80g"],
+            ["Chicken breast", "80g"],
+            ["Onions", "30g"]
         ],
-        "bestWith": [
-            5,
-            28,
-            20
-        ]
+        "bestWith": [5, 28, 20]
     },
     {
         "id": 40,
@@ -1400,36 +638,14 @@
         "image": "/pizza6.jpg",
         "price": "180",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "cheese",
-                "80g"
-            ],
-            [
-                "Zucchini",
-                "40g"
-            ],
-            [
-                "Mushrooms",
-                "40g"
-            ],
-            [
-                "Bell peppers",
-                "40g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["cheese", "80g"],
+            ["Zucchini", "40g"],
+            ["Mushrooms", "40g"],
+            ["Bell peppers", "40g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            34
-        ]
+        "bestWith": [2, 5, 34]
     },
     {
         "id": 41,
@@ -1439,32 +655,13 @@
         "image": "/pizza7.jpg",
         "price": "185",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Ham",
-                "60g"
-            ],
-            [
-                "Pineapple",
-                "50g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Ham", "60g"],
+            ["Pineapple", "50g"]
         ],
-        "bestWith": [
-            5,
-            29,
-            24
-        ]
+        "bestWith": [5, 29, 24]
     },
     {
         "id": 42,
@@ -1474,32 +671,13 @@
         "image": "/pizza8.jpg",
         "price": "175",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "60g"
-            ],
-            [
-                "Ricotta",
-                "40g"
-            ],
-            [
-                "Spinach",
-                "40g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "60g"],
+            ["Ricotta", "40g"],
+            ["Spinach", "40g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            35
-        ]
+        "bestWith": [2, 5, 35]
     },
     {
         "id": 43,
@@ -1509,40 +687,15 @@
         "image": "/pizza9.jpg",
         "price": "195",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Pepperoni",
-                "40g"
-            ],
-            [
-                "Sausage",
-                "40g"
-            ],
-            [
-                "Ham",
-                "40g"
-            ],
-            [
-                "Bacon",
-                "40g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Pepperoni", "40g"],
+            ["Sausage", "40g"],
+            ["Ham", "40g"],
+            ["Bacon", "40g"]
         ],
-        "bestWith": [
-            5,
-            28,
-            16
-        ]
+        "bestWith": [5, 28, 16]
     },
     {
         "id": 44,
@@ -1552,36 +705,14 @@
         "image": "/pizza10.jpg",
         "price": "185",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "cheese",
-                "80g"
-            ],
-            [
-                "Olives",
-                "30g"
-            ],
-            [
-                "Artichokes",
-                "40g"
-            ],
-            [
-                "Spinach",
-                "40g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["cheese", "80g"],
+            ["Olives", "30g"],
+            ["Artichokes", "40g"],
+            ["Spinach", "40g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            32
-        ]
+        "bestWith": [2, 5, 32]
     },
     {
         "id": 45,
@@ -1591,32 +722,13 @@
         "image": "/pizza11.jpg",
         "price": "190",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Tomato sauce",
-                "60g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Mushrooms",
-                "60g"
-            ],
-            [
-                "Truffle oil",
-                "5g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Tomato sauce", "60g"],
+            ["Mozzarella", "80g"],
+            ["Mushrooms", "60g"],
+            ["Truffle oil", "5g"]
         ],
-        "bestWith": [
-            2,
-            5,
-            33
-        ]
+        "bestWith": [2, 5, 33]
     },
     {
         "id": 46,
@@ -1626,32 +738,13 @@
         "image": "/pizza12.jpg",
         "price": "190",
         "ingredients": [
-            [
-                "Pizza dough",
-                "120g"
-            ],
-            [
-                "Buffalo sauce",
-                "40g"
-            ],
-            [
-                "Mozzarella",
-                "80g"
-            ],
-            [
-                "Chicken breast",
-                "80g"
-            ],
-            [
-                "Ranch dressing",
-                "20g"
-            ]
+            ["Pizza dough", "120g"],
+            ["Buffalo sauce", "40g"],
+            ["Mozzarella", "80g"],
+            ["Chicken breast", "80g"],
+            ["Ranch dressing", "20g"]
         ],
-        "bestWith": [
-            5,
-            28,
-            22
-        ]
+        "bestWith": [5, 28, 22]
     },
     {
         "id": 47,
@@ -1661,32 +754,13 @@
         "image": "/dessert2.jpg",
         "price": "105",
         "ingredients": [
-            [
-                "Dark chocolate",
-                "60g"
-            ],
-            [
-                "Butter",
-                "30g"
-            ],
-            [
-                "Eggs",
-                "40g"
-            ],
-            [
-                "Flour",
-                "20g"
-            ],
-            [
-                "Sugar",
-                "20g"
-            ]
+            ["Dark chocolate", "60g"],
+            ["Butter", "30g"],
+            ["Eggs", "40g"],
+            ["Flour", "20g"],
+            ["Sugar", "20g"]
         ],
-        "bestWith": [
-            5,
-            36,
-            41
-        ]
+        "bestWith": [5, 36, 41]
     },
     {
         "id": 48,
@@ -1696,32 +770,13 @@
         "image": "/dessert3.jpg",
         "price": "110",
         "ingredients": [
-            [
-                "Cream cheese",
-                "80g"
-            ],
-            [
-                "Strawberries",
-                "60g"
-            ],
-            [
-                "Sugar",
-                "30g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Flour",
-                "30g"
-            ]
+            ["Cream cheese", "80g"],
+            ["Strawberries", "60g"],
+            ["Sugar", "30g"],
+            ["Butter", "20g"],
+            ["Flour", "30g"]
         ],
-        "bestWith": [
-            5,
-            35,
-            28
-        ]
+        "bestWith": [5, 35, 28]
     },
     {
         "id": 49,
@@ -1731,32 +786,13 @@
         "image": "/dessert4.jpg",
         "price": "115",
         "ingredients": [
-            [
-                "Mascarpone",
-                "80g"
-            ],
-            [
-                "Ladyfingers",
-                "60g"
-            ],
-            [
-                "Coffee",
-                "40g"
-            ],
-            [
-                "Cocoa powder",
-                "10g"
-            ],
-            [
-                "Sugar",
-                "20g"
-            ]
+            ["Mascarpone", "80g"],
+            ["Ladyfingers", "60g"],
+            ["Coffee", "40g"],
+            ["Cocoa powder", "10g"],
+            ["Sugar", "20g"]
         ],
-        "bestWith": [
-            5,
-            36,
-            20
-        ]
+        "bestWith": [5, 36, 20]
     },
     {
         "id": 50,
@@ -1766,32 +802,13 @@
         "image": "/dessert5.jpg",
         "price": "120",
         "ingredients": [
-            [
-                "Cream cheese",
-                "80g"
-            ],
-            [
-                "Matcha powder",
-                "10g"
-            ],
-            [
-                "Sugar",
-                "30g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ],
-            [
-                "Flour",
-                "30g"
-            ]
+            ["Cream cheese", "80g"],
+            ["Matcha powder", "10g"],
+            ["Sugar", "30g"],
+            ["Butter", "20g"],
+            ["Flour", "30g"]
         ],
-        "bestWith": [
-            5,
-            40,
-            34
-        ]
+        "bestWith": [5, 40, 34]
     },
     {
         "id": 51,
@@ -1801,32 +818,13 @@
         "image": "/dessert6.jpg",
         "price": "100",
         "ingredients": [
-            [
-                "Phyllo pastry",
-                "60g"
-            ],
-            [
-                "Walnuts",
-                "40g"
-            ],
-            [
-                "Pistachios",
-                "40g"
-            ],
-            [
-                "Honey",
-                "30g"
-            ],
-            [
-                "Butter",
-                "20g"
-            ]
+            ["Phyllo pastry", "60g"],
+            ["Walnuts", "40g"],
+            ["Pistachios", "40g"],
+            ["Honey", "30g"],
+            ["Butter", "20g"]
         ],
-        "bestWith": [
-            5,
-            44,
-            19
-        ]
+        "bestWith": [5, 44, 19]
     },
     {
         "id": 52,
@@ -1836,28 +834,12 @@
         "image": "/dessert7.jpg",
         "price": "95",
         "ingredients": [
-            [
-                "Mango",
-                "80g"
-            ],
-            [
-                "Cream",
-                "60g"
-            ],
-            [
-                "Sugar",
-                "20g"
-            ],
-            [
-                "Gelatin",
-                "5g"
-            ]
+            ["Mango", "80g"],
+            ["Cream", "60g"],
+            ["Sugar", "20g"],
+            ["Gelatin", "5g"]
         ],
-        "bestWith": [
-            5,
-            34,
-            7
-        ]
+        "bestWith": [5, 34, 7]
     },
     {
         "id": 53,
@@ -1867,36 +849,14 @@
         "image": "/panna-cotta.webp",
         "price": "100",
         "ingredients": [
-            [
-                "Cream",
-                "80g"
-            ],
-            [
-                "Milk",
-                "40g"
-            ],
-            [
-                "Sugar",
-                "20g"
-            ],
-            [
-                "Vanilla",
-                "5g"
-            ],
-            [
-                "Gelatin",
-                "5g"
-            ],
-            [
-                "Berry coulis",
-                "30g"
-            ]
+            ["Cream", "80g"],
+            ["Milk", "40g"],
+            ["Sugar", "20g"],
+            ["Vanilla", "5g"],
+            ["Gelatin", "5g"],
+            ["Berry coulis", "30g"]
         ],
-        "bestWith": [
-            5,
-            28,
-            36
-        ]
+        "bestWith": [5, 28, 36]
     },
     {
         "id": 54,
@@ -1905,17 +865,8 @@
         "description": "Bright, tangy juice squeezed from ripe oranges. Refreshing and full of vitamin C.",
         "image": "/juice1.jpg",
         "price": "60",
-        "ingredients": [
-            [
-                "Oranges",
-                "200g"
-            ]
-        ],
-        "bestWith": [
-            47,
-            28,
-            36
-        ]
+        "ingredients": [["Oranges", "200g"]],
+        "bestWith": [47, 28, 36]
     },
     {
         "id": 55,
@@ -1924,17 +875,8 @@
         "description": "Sweet, crisp juice pressed from fresh apples. Smooth and naturally refreshing.",
         "image": "/juice2.jpg",
         "price": "55",
-        "ingredients": [
-            [
-                "Apples",
-                "200g"
-            ]
-        ],
-        "bestWith": [
-            48,
-            29,
-            38
-        ]
+        "ingredients": [["Apples", "200g"]],
+        "bestWith": [48, 29, 38]
     },
     {
         "id": 56,
@@ -1944,20 +886,10 @@
         "image": "/juice3.jpg",
         "price": "65",
         "ingredients": [
-            [
-                "Carrots",
-                "150g"
-            ],
-            [
-                "Ginger",
-                "10g"
-            ]
+            ["Carrots", "150g"],
+            ["Ginger", "10g"]
         ],
-        "bestWith": [
-            31,
-            8,
-            40
-        ]
+        "bestWith": [31, 8, 40]
     },
     {
         "id": 57,
@@ -1966,17 +898,8 @@
         "description": "Deep ruby juice with tart-sweet flavor. Rich in antioxidants and refreshing.",
         "image": "/juice4.jpg",
         "price": "70",
-        "ingredients": [
-            [
-                "Pomegranate seeds",
-                "200g"
-            ]
-        ],
-        "bestWith": [
-            32,
-            7,
-            45
-        ]
+        "ingredients": [["Pomegranate seeds", "200g"]],
+        "bestWith": [32, 7, 45]
     },
     {
         "id": 58,
@@ -1986,24 +909,11 @@
         "image": "/juice5.jpg",
         "price": "75",
         "ingredients": [
-            [
-                "Pineapple",
-                "80g"
-            ],
-            [
-                "Mango",
-                "80g"
-            ],
-            [
-                "Passionfruit",
-                "40g"
-            ]
+            ["Pineapple", "80g"],
+            ["Mango", "80g"],
+            ["Passionfruit", "40g"]
         ],
-        "bestWith": [
-            34,
-            52,
-            41
-        ]
+        "bestWith": [34, 52, 41]
     },
     {
         "id": 59,
@@ -2013,20 +923,10 @@
         "image": "/juice6.jpg",
         "price": "65",
         "ingredients": [
-            [
-                "Beetroot",
-                "100g"
-            ],
-            [
-                "Apple",
-                "100g"
-            ]
+            ["Beetroot", "100g"],
+            ["Apple", "100g"]
         ],
-        "bestWith": [
-            32,
-            18,
-            44
-        ]
+        "bestWith": [32, 18, 44]
     },
     {
         "id": 60,
@@ -2036,20 +936,10 @@
         "image": "/tea1.jpg",
         "price": "55",
         "ingredients": [
-            [
-                "Green tea leaves",
-                "200g"
-            ],
-            [
-                "Jasmine flowers",
-                "5g"
-            ]
+            ["Green tea leaves", "200g"],
+            ["Jasmine flowers", "5g"]
         ],
-        "bestWith": [
-            28,
-            47,
-            36
-        ]
+        "bestWith": [28, 47, 36]
     },
     {
         "id": 61,
@@ -2059,20 +949,10 @@
         "image": "/tea2.jpg",
         "price": "50",
         "ingredients": [
-            [
-                "Black tea leaves",
-                "200g"
-            ],
-            [
-                "Bergamot oil",
-                "2g"
-            ]
+            ["Black tea leaves", "200g"],
+            ["Bergamot oil", "2g"]
         ],
-        "bestWith": [
-            49,
-            25,
-            37
-        ]
+        "bestWith": [49, 25, 37]
     },
     {
         "id": 62,
@@ -2081,17 +961,8 @@
         "description": "Gentle chamomile flowers steeped for a calming infusion. Soft, floral, and relaxing.",
         "image": "/tea3.jpg",
         "price": "50",
-        "ingredients": [
-            [
-                "Chamomile flowers",
-                "200g"
-            ]
-        ],
-        "bestWith": [
-            53,
-            17,
-            42
-        ]
+        "ingredients": [["Chamomile flowers", "200g"]],
+        "bestWith": [53, 17, 42]
     },
     {
         "id": 63,
@@ -2101,24 +972,11 @@
         "image": "/tea4.jpg",
         "price": "60",
         "ingredients": [
-            [
-                "Hibiscus petals",
-                "200g"
-            ],
-            [
-                "Sugar",
-                "15g"
-            ],
-            [
-                "Ice",
-                "100g"
-            ]
+            ["Hibiscus petals", "200g"],
+            ["Sugar", "15g"],
+            ["Ice", "100g"]
         ],
-        "bestWith": [
-            35,
-            52,
-            38
-        ]
+        "bestWith": [35, 52, 38]
     },
     {
         "id": 64,
@@ -2128,20 +986,10 @@
         "image": "/coffee1.jpg",
         "price": "50",
         "ingredients": [
-            [
-                "Coffee beans",
-                "20g"
-            ],
-            [
-                "Water",
-                "30ml"
-            ]
+            ["Coffee beans", "20g"],
+            ["Water", "30ml"]
         ],
-        "bestWith": [
-            49,
-            25,
-            43
-        ]
+        "bestWith": [49, 25, 43]
     },
     {
         "id": 65,
@@ -2151,24 +999,11 @@
         "image": "/coffee2.jpg",
         "price": "65",
         "ingredients": [
-            [
-                "Espresso",
-                "30ml"
-            ],
-            [
-                "Steamed milk",
-                "60ml"
-            ],
-            [
-                "Milk foam",
-                "30ml"
-            ]
+            ["Espresso", "30ml"],
+            ["Steamed milk", "60ml"],
+            ["Milk foam", "30ml"]
         ],
-        "bestWith": [
-            48,
-            47,
-            36
-        ]
+        "bestWith": [48, 47, 36]
     },
     {
         "id": 66,
@@ -2178,20 +1013,10 @@
         "image": "/coffee3.jpg",
         "price": "70",
         "ingredients": [
-            [
-                "Espresso",
-                "30ml"
-            ],
-            [
-                "Steamed milk",
-                "120ml"
-            ]
+            ["Espresso", "30ml"],
+            ["Steamed milk", "120ml"]
         ],
-        "bestWith": [
-            50,
-            53,
-            42
-        ]
+        "bestWith": [50, 53, 42]
     },
     {
         "id": 67,
@@ -2201,24 +1026,11 @@
         "image": "/coffee4.jpg",
         "price": "75",
         "ingredients": [
-            [
-                "Espresso",
-                "30ml"
-            ],
-            [
-                "Milk",
-                "60ml"
-            ],
-            [
-                "Ice",
-                "100g"
-            ]
+            ["Espresso", "30ml"],
+            ["Milk", "60ml"],
+            ["Ice", "100g"]
         ],
-        "bestWith": [
-            52,
-            35,
-            41
-        ]
+        "bestWith": [52, 35, 41]
     },
     {
         "id": 68,
@@ -2227,17 +1039,8 @@
         "description": "Full-bodied red wine with dark fruit notes. Smooth, bold, and elegant.",
         "image": "/wine1.jpg",
         "price": "120",
-        "ingredients": [
-            [
-                "Cabernet Sauvignon grapes",
-                "200ml"
-            ]
-        ],
-        "bestWith": [
-            23,
-            13,
-            43
-        ]
+        "ingredients": [["Cabernet Sauvignon grapes", "200ml"]],
+        "bestWith": [23, 13, 43]
     },
     {
         "id": 69,
@@ -2246,17 +1049,8 @@
         "description": "Crisp white wine with citrus and oak notes. Light, refreshing, and smooth.",
         "image": "/wine2.jpg",
         "price": "115",
-        "ingredients": [
-            [
-                "Chardonnay grapes",
-                "200ml"
-            ]
-        ],
-        "bestWith": [
-            7,
-            28,
-            42
-        ]
+        "ingredients": [["Chardonnay grapes", "200ml"]],
+        "bestWith": [7, 28, 42]
     },
     {
         "id": 70,
@@ -2265,17 +1059,8 @@
         "description": "Effervescent sparkling wine with fruity notes. Festive, crisp, and lively.",
         "image": "/wine3.jpg",
         "price": "130",
-        "ingredients": [
-            [
-                "Prosecco grapes",
-                "200ml"
-            ]
-        ],
-        "bestWith": [
-            53,
-            19,
-            36
-        ]
+        "ingredients": [["Prosecco grapes", "200ml"]],
+        "bestWith": [53, 19, 36]
     },
     {
         "id": 71,
@@ -2285,20 +1070,10 @@
         "image": "/beer1.jpg",
         "price": "85",
         "ingredients": [
-            [
-                "Barley malt",
-                "200ml"
-            ],
-            [
-                "Hops",
-                "5g"
-            ]
+            ["Barley malt", "200ml"],
+            ["Hops", "5g"]
         ],
-        "bestWith": [
-            16,
-            25,
-            41
-        ]
+        "bestWith": [16, 25, 41]
     },
     {
         "id": 72,
@@ -2308,20 +1083,10 @@
         "image": "/beer2.jpg",
         "price": "95",
         "ingredients": [
-            [
-                "Barley malt",
-                "200ml"
-            ],
-            [
-                "Hops",
-                "10g"
-            ]
+            ["Barley malt", "200ml"],
+            ["Hops", "10g"]
         ],
-        "bestWith": [
-            22,
-            43,
-            39
-        ]
+        "bestWith": [22, 43, 39]
     },
     {
         "id": 73,
@@ -2331,32 +1096,13 @@
         "image": "/cocktail1.jpg",
         "price": "95",
         "ingredients": [
-            [
-                "White rum",
-                "50ml"
-            ],
-            [
-                "Mint leaves",
-                "5g"
-            ],
-            [
-                "Lime juice",
-                "20ml"
-            ],
-            [
-                "Sugar",
-                "10g"
-            ],
-            [
-                "Soda water",
-                "100ml"
-            ]
+            ["White rum", "50ml"],
+            ["Mint leaves", "5g"],
+            ["Lime juice", "20ml"],
+            ["Sugar", "10g"],
+            ["Soda water", "100ml"]
         ],
-        "bestWith": [
-            28,
-            34,
-            40
-        ]
+        "bestWith": [28, 34, 40]
     },
     {
         "id": 74,
@@ -2366,28 +1112,12 @@
         "image": "/cocktail2.jpg",
         "price": "100",
         "ingredients": [
-            [
-                "Tequila",
-                "50ml"
-            ],
-            [
-                "Triple sec",
-                "20ml"
-            ],
-            [
-                "Lime juice",
-                "20ml"
-            ],
-            [
-                "Salt rim",
-                "2g"
-            ]
+            ["Tequila", "50ml"],
+            ["Triple sec", "20ml"],
+            ["Lime juice", "20ml"],
+            ["Salt rim", "2g"]
         ],
-        "bestWith": [
-            41,
-            22,
-            46
-        ]
+        "bestWith": [41, 22, 46]
     },
     {
         "id": 75,
@@ -2397,28 +1127,12 @@
         "image": "/cocktail3.jpg",
         "price": "105",
         "ingredients": [
-            [
-                "Whiskey",
-                "50ml"
-            ],
-            [
-                "Lemon juice",
-                "20ml"
-            ],
-            [
-                "Sugar syrup",
-                "10ml"
-            ],
-            [
-                "Egg white (optional)",
-                "10ml"
-            ]
+            ["Whiskey", "50ml"],
+            ["Lemon juice", "20ml"],
+            ["Sugar syrup", "10ml"],
+            ["Egg white (optional)", "10ml"]
         ],
-        "bestWith": [
-            25,
-            43,
-            47
-        ]
+        "bestWith": [25, 43, 47]
     },
     {
         "id": 76,
@@ -2428,24 +1142,11 @@
         "image": "/cocktail4.jpg",
         "price": "95",
         "ingredients": [
-            [
-                "Gin",
-                "50ml"
-            ],
-            [
-                "Tonic water",
-                "150ml"
-            ],
-            [
-                "Lime wedge",
-                "10g"
-            ]
+            ["Gin", "50ml"],
+            ["Tonic water", "150ml"],
+            ["Lime wedge", "10g"]
         ],
-        "bestWith": [
-            29,
-            32,
-            53
-        ]
+        "bestWith": [29, 32, 53]
     },
     {
         "id": 77,
@@ -2455,27 +1156,11 @@
         "image": "/cocktail5.jpg",
         "price": "110",
         "ingredients": [
-            [
-                "Dark rum",
-                "50ml"
-            ],
-            [
-                "Pineapple juice",
-                "40ml"
-            ],
-            [
-                "Orange juice",
-                "40ml"
-            ],
-            [
-                "Grenadine",
-                "10ml"
-            ]
+            ["Dark rum", "50ml"],
+            ["Pineapple juice", "40ml"],
+            ["Orange juice", "40ml"],
+            ["Grenadine", "10ml"]
         ],
-        "bestWith": [
-            34,
-            52,
-            41
-        ]
+        "bestWith": [34, 52, 41]
     }
 ]

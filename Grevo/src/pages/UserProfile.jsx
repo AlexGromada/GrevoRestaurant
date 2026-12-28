@@ -15,11 +15,9 @@ function UserProfile() {
     const dispatch = useDispatch();
     const navigate = useNavigate();
 
-    const user = useSelector(state => state.auth.user);
-    const orders = useSelector(state => state.orders.list);
-    const loading = useSelector(
-        state => state.auth.loading || state.orders.loading
-    );
+    const user = useSelector((state) => state.auth.user);
+    const orders = useSelector((state) => state.orders.list);
+    const loading = useSelector((state) => state.auth.loading || state.orders.loading);
 
     useEffect(() => {
         if (user && orders.length === 0) {
@@ -50,10 +48,7 @@ function UserProfile() {
                             />
                             <span className="profile-info__email">{email}</span>
                         </div>
-                        <button
-                            className="profile-info__logout"
-                            onClick={logOut}
-                        >
+                        <button className="profile-info__logout" onClick={logOut}>
                             Log Out
                         </button>
                     </section>

@@ -1,7 +1,17 @@
-import express from 'express';
-import bcrypt from 'bcrypt';
-import jwt from 'jsonwebtoken';
-import { getUser, getUserById, addUser, getCart, updateCart, getOrderHistory, addOrder, getReservationsByDate, addReservation } from '../data/usersData.js';
+import express from "express";
+import bcrypt from "bcrypt";
+import jwt from "jsonwebtoken";
+import {
+    getUser,
+    getUserById,
+    addUser,
+    getCart,
+    updateCart,
+    getOrderHistory,
+    addOrder,
+    getReservationsByDate,
+    addReservation,
+} from "../data/usersData.js";
 
 const router = express.Router();
 
@@ -22,8 +32,8 @@ function authMiddleware(req, res, next) {
 }
 
 // Registration route
-router.post('/register', async (req, res) => {
-    const { email, password} = req.body;
+router.post("/register", async (req, res) => {
+    const { email, password } = req.body;
 
     try {
         const hashed = await bcrypt.hash(password, 10);
@@ -36,7 +46,7 @@ router.post('/register', async (req, res) => {
 });
 
 // Login route
-router.post('/login', async (req, res) => {
+router.post("/login", async (req, res) => {
     const { email, password } = req.body;
 
     try {
@@ -60,7 +70,7 @@ router.post('/login', async (req, res) => {
 });
 
 // Check if user is logged in
-router.get('/check', authMiddleware, async (req, res) => {
+router.get("/check", authMiddleware, async (req, res) => {
     try {
         const user = await getUserById(req.userId);
         if (!user) return res.json({ loggedIn: false });
@@ -73,24 +83,24 @@ router.get('/check', authMiddleware, async (req, res) => {
 });
 
 // Cart routes
-router.get('/cart', authMiddleware, async (req, res) => {
+router.get("/cart", authMiddleware, async (req, res) => {
     const products = await getCart(req.userId);
     res.json({ products });
 });
 
-router.post('/cart', authMiddleware, async (req, res) => {
+router.post("/cart", authMiddleware, async (req, res) => {
     const { products } = req.body;
     await updateCart(req.userId, products);
     res.json({ success: true });
 });
 
 // Orders routes
-router.get('/orders', authMiddleware, async (req, res) => {
+router.get("/orders", authMiddleware, async (req, res) => {
     const orders = await getOrderHistory(req.userId);
     res.json({ orders });
 });
 
-router.post('/orders', authMiddleware, async (req, res) => {
+router.post("/orders", authMiddleware, async (req, res) => {
     const { products, totalPrice } = req.body;
 
     const order = {
@@ -105,9 +115,9 @@ router.post('/orders', authMiddleware, async (req, res) => {
 });
 
 // Reservations Routes
-router.get('/reservations', authMiddleware, async (req, res) => {
+router.get("/reservations", authMiddleware, async (req, res) => {
     const { date } = req.query;
-    
+
     if (!date) return res.status(400).json({ error: "Date is required" });
 
     try {
@@ -118,7 +128,7 @@ router.get('/reservations', authMiddleware, async (req, res) => {
     }
 });
 
-router.post('/reservations', authMiddleware, async (req, res) => {
+router.post("/reservations", authMiddleware, async (req, res) => {
     const { tableId, date, time, duration, guests } = req.body;
 
     if (!tableId || !date || !time || !duration || !guests) {

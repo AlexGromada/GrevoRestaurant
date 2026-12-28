@@ -1,47 +1,35 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 
-export const fetchCart = createAsyncThunk(
-    "cart/fetchCart",
-    async (_, thunkAPI) => {
-        const token = localStorage.getItem("token");
-        if (!token) return [];
+export const fetchCart = createAsyncThunk("cart/fetchCart", async (_, thunkAPI) => {
+    const token = localStorage.getItem("token");
+    if (!token) return [];
 
-        const res = await fetch(
-            "https://grevo-server.onrender.com/auth/cart",
-            {
-                headers: {
-                    Authorization: `Bearer ${token}`,
-                },
-            }
-        );
+    const res = await fetch("https://grevo-server.onrender.com/auth/cart", {
+        headers: {
+            Authorization: `Bearer ${token}`,
+        },
+    });
 
-        const data = await res.json();
-        return data.products || [];
-    }
-);
+    const data = await res.json();
+    return data.products || [];
+});
 
-export const syncCart = createAsyncThunk(
-    "cart/syncCart",
-    async (_, thunkAPI) => {
-        const state = thunkAPI.getState();
-        const cartItems = state.cart.items;
+export const syncCart = createAsyncThunk("cart/syncCart", async (_, thunkAPI) => {
+    const state = thunkAPI.getState();
+    const cartItems = state.cart.items;
 
-        const token = localStorage.getItem("token");
-        if (!token) return;
+    const token = localStorage.getItem("token");
+    if (!token) return;
 
-        await fetch(
-            "https://grevo-server.onrender.com/auth/cart",
-            {
-                method: "POST",
-                headers: {
-                    "Content-Type": "application/json",
-                    Authorization: `Bearer ${token}`,
-                },
-                body: JSON.stringify({ products: cartItems }),
-            }
-        );
-    }
-);
+    await fetch("https://grevo-server.onrender.com/auth/cart", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json",
+            Authorization: `Bearer ${token}`,
+        },
+        body: JSON.stringify({ products: cartItems }),
+    });
+});
 
 export const checkout = createAsyncThunk(
     "cart/checkout",
@@ -52,7 +40,7 @@ export const checkout = createAsyncThunk(
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
-                    "Authorization": `Bearer ${token}`,
+                    Authorization: `Bearer ${token}`,
                 },
                 body: JSON.stringify(orderPayload),
             });
@@ -67,7 +55,7 @@ export const checkout = createAsyncThunk(
         } catch (error) {
             return rejectWithValue(error.message);
         }
-    }
+    },
 );
 
 const cartSlice = createSlice({
@@ -75,11 +63,11 @@ const cartSlice = createSlice({
     initialState: {
         items: [],
         loading: false,
-        syncing: false
+        syncing: false,
     },
     reducers: {
         addToCart(state, action) {
-            const item = state.items.find(i => i.id === action.payload.id);
+            const item = state.items.find((i) => i.id === action.payload.id);
 
             if (item) {
                 item.quantity += action.payload.quantity;
@@ -88,17 +76,15 @@ const cartSlice = createSlice({
             }
         },
         increaseQuantity(state, action) {
-            const item = state.items.find(i => i.id === action.payload);
+            const item = state.items.find((i) => i.id === action.payload);
             if (item) item.quantity += 1;
         },
         decreaseQuantity(state, action) {
-            const item = state.items.find(i => i.id === action.payload);
+            const item = state.items.find((i) => i.id === action.payload);
             if (item && item.quantity > 1) item.quantity -= 1;
         },
         removeFromCart(state, action) {
-            state.items = state.items.filter(
-                (item) => item.id !== action.payload
-            );
+            state.items = state.items.filter((item) => item.id !== action.payload);
         },
         clearCart(state) {
             state.items = [];
@@ -130,12 +116,7 @@ const cartSlice = createSlice({
     },
 });
 
-export const {
-    addToCart,
-    increaseQuantity,
-    decreaseQuantity,
-    removeFromCart,
-    clearCart,
-} = cartSlice.actions;
+export const { addToCart, increaseQuantity, decreaseQuantity, removeFromCart, clearCart } =
+    cartSlice.actions;
 
 export default cartSlice.reducer;

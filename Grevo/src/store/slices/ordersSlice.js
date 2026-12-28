@@ -1,24 +1,18 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 
-export const fetchOrders = createAsyncThunk(
-    "orders/fetchOrders",
-    async (_, thunkAPI) => {
-        const token = localStorage.getItem("token");
-        if (!token) return [];
+export const fetchOrders = createAsyncThunk("orders/fetchOrders", async (_, thunkAPI) => {
+    const token = localStorage.getItem("token");
+    if (!token) return [];
 
-        const res = await fetch(
-            "https://grevo-server.onrender.com/auth/orders",
-            {
-                headers: {
-                    Authorization: `Bearer ${token}`,
-                },
-            }
-        );
+    const res = await fetch("https://grevo-server.onrender.com/auth/orders", {
+        headers: {
+            Authorization: `Bearer ${token}`,
+        },
+    });
 
-        const data = await res.json();
-        return data.orders || [];
-    }
-);
+    const data = await res.json();
+    return data.orders || [];
+});
 
 const ordersSlice = createSlice({
     name: "orders",
@@ -45,7 +39,7 @@ const ordersSlice = createSlice({
                 state.list = [];
                 state.loading = false;
                 state.error = action.error.message;
-            })
+            });
     },
 });
 
